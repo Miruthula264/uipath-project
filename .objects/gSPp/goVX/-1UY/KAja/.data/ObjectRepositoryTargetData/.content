@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3CaYNLDHhEuBeHX6Afxk6g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfacF5WniM9Y7R6CYQyMZML4nAkZPyCJegjPT0B_E8lELO7iw/viewform" CVScreenId="d1dcbb3e-d234-45a0-b22a-7fa0a66cc36a" CvElementArea="557, 772, 123, 49" CvTextArea="586, 787, 63, 17" CvTextArgument="Submit" CvType="Button" DesignTimeRectangle="589, 774, 60, 45" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='Submit' tag='SPAN' type='' class='NPEfkd RveJvd snByac' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Submit' /&gt;" Guid="eeb136f5-6358-41dd-864a-f1b6935b97ac" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Application form' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d1dcbb3e-d234-45a0-b22a-7fa0a66cc36a" CvElementArea="557, 772, 123, 49" CvTextArea="586, 787, 63, 17" CvTextArgument="Submit" CvType="Button" DesignTimeRectangle="559, 774, 120, 45" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-role='button' tag='DIV' type='' class='uArJ5e UQuaGc Y5sE8d VkkpIf QvWxOd' aaname='' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Submit' /&gt;" Guid="c0b3ff71-3764-4991-bfc4-2154c6042037" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="427004367b77fdc0b795fd05b830ac41.png" xmlns="">0XNTY_FiRRUesglRIy39LHA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

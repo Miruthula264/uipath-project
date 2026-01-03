@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="CFbhIgFbzkmsnW902XViLA" Reference="nX6xRndHkky5aAjNZwAKGA/CzEJq_mHdUez1zdt5zPKhQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfacF5WniM9Y7R6CYQyMZML4nAkZPyCJegjPT0B_E8lELO7iw/viewform" CVScreenId="fa1d9607-8fd3-41cb-bb1a-cba241d74ef4" CvElementArea="586, 809, 376, 42" CvType="InputBox" DesignTimeRectangle="591, 800, 369, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl type='' class='aCsJod oJeWuf' tag='DIV' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="7d7bfb16-b21e-49bf-adb5-671057f1171a" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Application form' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="fa1d9607-8fd3-41cb-bb1a-cba241d74ef4" CvTextArea="589, 755, 138, 18" CvTextArgument="Mobile Number" CvType="Text" DesignTimeRectangle="591, 750, 136, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='i6' tag='SPAN' type='' class='M7eMe' aaname='Mobile Number' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Mobile Number' /&gt;" Guid="1ecf20ff-9aec-4645-b84c-b503de9229b4" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2ab1bed045aaa7efc962655fa1a674af.png" xmlns="">0Lr5EonnSok-C0NQ6d7dBYA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

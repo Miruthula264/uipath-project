@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sOYdlkVUak27uvvSRtUikA" Reference="nX6xRndHkky5aAjNZwAKGA/3kSJGKwGa0WwBZc-43Hqnw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfacF5WniM9Y7R6CYQyMZML4nAkZPyCJegjPT0B_E8lELO7iw/viewform" CVScreenId="d91b1607-bba7-4455-a018-fffe1e667ed4" CvTextArea="589, 1011, 102, 18" CvTextArgument="Your answer" CvType="Text" DesignTimeRectangle="591, 498, 369, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-labelledby='i11 i14' tag='INPUT' type='text' class='whsOnd zHQkBf' aaname='' matching:aria-labelledby='fuzzy' fuzzylevel:aria-labelledby='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="169b4675-a1b3-43d7-86e7-f183d94185e9" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Application form' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d91b1607-bba7-4455-a018-fffe1e667ed4" CvTextArea="589, 942, 147, 22" CvTextArgument="University Name" CvType="Text" DesignTimeRectangle="591, 431, 145, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='i11' tag='SPAN' type='' class='M7eMe' aaname='University Name' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='University Name' /&gt;" Guid="bf7e238f-56eb-4250-9489-337f9cf6b191" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b0098e5e44856624fbefb121ae850aaa.png" xmlns="">0FAZNdOgWNUm-FSEHaoiqeg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

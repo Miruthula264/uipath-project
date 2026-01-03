@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-hL-eRDZhkO-dEsWtDfsjQ" Reference="nX6xRndHkky5aAjNZwAKGA/217R14S7xkGjss5q9l9eiw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfacF5WniM9Y7R6CYQyMZML4nAkZPyCJegjPT0B_E8lELO7iw/viewform" CVScreenId="0a733145-eb23-45ea-9e3c-7706b8d5d214" CvElementArea="586, 676, 376, 43" CvType="InputBox" DesignTimeRectangle="591, 667, 369, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl type='' class='aCsJod oJeWuf' tag='DIV' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="7a9bd94e-c42f-4142-85a1-2c82d7d05b6b" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Application form' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="0a733145-eb23-45ea-9e3c-7706b8d5d214" CvTextArea="589, 624, 77, 17" CvTextArgument="E mail id" CvType="Text" DesignTimeRectangle="591, 617, 75, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='i16' tag='SPAN' type='' class='M7eMe' aaname='E mail id' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='E mail id' /&gt;" Guid="e0ff8ad3-a7c5-488a-aad5-b24ae39fd7ad" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e6ab6dab64ba9099f327f3446a53ce44.png" xmlns="">0ISGB5YMMcEKvZ6QAd5vLKQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

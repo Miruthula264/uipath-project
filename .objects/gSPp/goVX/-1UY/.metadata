@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Application form",
+  "Type": "Screen",
+  "Id": "-1UYSYpv9E6-l_CR0oxndg",
+  "Reference": "nX6xRndHkky5aAjNZwAKGA/-1UYSYpv9E6-l_CR0oxndg",
+  "ParentRef": "nX6xRndHkky5aAjNZwAKGA/goVX8GZxMk-_AxqY2IlF_Q",
+  "Created": "2026-01-03T16:08:50.9029257Z",
+  "Updated": "2026-01-03T16:08:50.9029257Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

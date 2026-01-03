@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Mobile Number",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "CzEJq_mHdUez1zdt5zPKhQ",
+  "Reference": "nX6xRndHkky5aAjNZwAKGA/CzEJq_mHdUez1zdt5zPKhQ",
+  "ParentRef": "nX6xRndHkky5aAjNZwAKGA/-1UYSYpv9E6-l_CR0oxndg",
+  "Created": "2026-01-03T16:11:22.8808218Z",
+  "Updated": "2026-01-03T16:11:22.8808218Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

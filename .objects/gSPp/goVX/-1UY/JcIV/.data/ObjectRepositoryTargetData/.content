@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FRPRY28r3063K2kvzzRPRQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/forms/d/e/1FAIpQLSfacF5WniM9Y7R6CYQyMZML4nAkZPyCJegjPT0B_E8lELO7iw/viewform" CVScreenId="5acbf8bf-1e5b-4597-8935-d47d78ff0660" CvElementArea="587, 583, 374, 40" CvType="InputBox" DesignTimeRectangle="591, 592, 99, 25" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Your answer' tag='DIV' /&gt;" Guid="3bff1615-19e7-4f79-9246-851aa71f0624" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Application form' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a0a90412233fc6a37f17b6b0ebbc1e0d.png" xmlns="">0ALSq4pCjvU-qPBeQR_OakA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
